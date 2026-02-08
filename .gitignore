@@ -1,0 +1,5 @@
+.env
+.DS_Store
+.gemini
+images/
+workflows/
